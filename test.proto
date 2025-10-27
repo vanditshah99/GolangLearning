@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+package test;
+
+option go_package = "github.com/vanditshah99/GolangLearning";
+
+message HelloRequest {
+  string name = 1;
+}
